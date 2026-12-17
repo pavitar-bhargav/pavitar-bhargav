@@ -20,6 +20,10 @@ Contributing backend improvements, bug fixes, and regression tests across produc
   Contributing to workflow orchestration and provider operators — focused on upstream spec alignment, safe lifecycle changes, and containerized verification in Breeze.  
   → [View pull requests](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3Apavitar-bhargav)
 
+* **OpenWISP** · *Python · Django · Networking*<br>
+  Contributing to OpenWISP backend modules and developer tooling — focused on system reliability, multi-tenant workflows, release automation, and regression test coverage.<br>
+  [→ View pull requests](https://github.com/search?q=org%3Aopenwisp+author%3Apavitar-bhargav+is%3Apr&type=pullrequests)
+
 ### Selected Projects
 
 * **This Week in AI** · *Next.js · TypeScript · Vercel*  
