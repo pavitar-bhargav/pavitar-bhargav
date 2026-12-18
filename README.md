@@ -42,7 +42,7 @@ Contributing backend improvements, bug fixes, and regression tests across produc
 
 **Languages:** Python · TypeScript · JavaScript · C++ · C · SQL  
 **Backend & Web:** Node.js · Django · Next.js · REST APIs · Supabase  
-**Infra & Tools:** Docker · Linux · Git · pytest · Vercel  
+**Infra & Tools:** Docker · OpenTelemetry · SQLite · Linux · Git · pytest · Vercel 
 
 ### Elsewhere
 
