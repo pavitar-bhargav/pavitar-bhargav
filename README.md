@@ -26,6 +26,10 @@ Contributing backend improvements, bug fixes, and regression tests across produc
 
 ### Selected Projects
 
+* **Tracegate** · *Python · asyncio · SQLite (WAL) · OpenTelemetry · MCP*  
+  Protocol-level stdio policy gateway, flight recorder, and deterministic time-travel replay engine for Model Context Protocol servers — featuring YAML guardrails, loop/budget circuit breakers, secret scrubbing, and OTLP GenAI tracing.  
+  [→ Repository](https://github.com/pavitar-bhargav/tracegate) · [→ Release v0.1.0](https://github.com/pavitar-bhargav/tracegate/releases/tag/v0.1.0)
+  
 * **This Week in AI** · *Next.js · TypeScript · Vercel*  
   Three-pane editorial workspace engineered for structured drafting and fact-checking, with deterministic draft-generation rules and a quote-verification layer for source fidelity.  
   → [Repository](https://github.com/pavitar-bhargav/twia-editorial-workspace)
