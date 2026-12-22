@@ -8,7 +8,7 @@ CS & Data Science undergrad (IIT Madras · MUJ) · Open-source contributor · Ba
 
 Contributing backend improvements, bug fixes, and regression tests across production open-source codebases:
 
-* **Taskdesk** · *TypeScript · Node.js*  
+* **DreamShift** · *TypeScript · Node.js*  
   Contributing to server-side agent orchestration — focused on state consistency, reliable delivery flows, and deterministic test coverage.  
   → [View pull requests](https://github.com/taskdeskdev/taskdesk/pulls?q=is%3Apr+author%3Apavitar-bhargav)
 
