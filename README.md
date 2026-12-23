@@ -22,7 +22,7 @@ Contributing backend improvements, bug fixes, and regression tests across produc
 
 * **OpenWISP** · *Python · Django · Networking*<br>
   Contributing to OpenWISP backend modules and developer tooling — focused on system reliability, multi-tenant workflows, release automation, and regression test coverage.<br>
-  [→ [View pull requests](https://github.com/search?q=is%3Apr+org%3Aopenwisp+author%3Apavitar-bhargav&type=pullrequests) · [View PR reviews](https://github.com/search?q=is%3Apr+org%3Aopenwisp+reviewed-by%3Apavitar-bhargav+-author%3Apavitar-bhargav+draft%3Afalse&type=pullrequests)
+  → [View pull requests](https://github.com/search?q=is%3Apr+org%3Aopenwisp+author%3Apavitar-bhargav&type=pullrequests) · [View PR reviews](https://github.com/search?q=is%3Apr+org%3Aopenwisp+reviewed-by%3Apavitar-bhargav+-author%3Apavitar-bhargav+draft%3Afalse&type=pullrequests)
 
 
 ### Selected Projects
