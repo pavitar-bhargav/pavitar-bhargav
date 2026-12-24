@@ -12,6 +12,11 @@ Contributing backend improvements, bug fixes, and regression tests across produc
   Contributing to server-side agent orchestration — focused on state consistency, reliable delivery flows, and deterministic test coverage.  
   → [View pull requests](https://github.com/taskdeskdev/taskdesk/pulls?q=is%3Apr+author%3Apavitar-bhargav)
 
+* **Mesa** · *Python · Agent-Based Modeling · pytest*<br>
+  Contributing to Mesa 4.0 core simulation internals and reactive signaling — focused on event ordering, deterministic state transitions, and regression test coverage.<br>
+  → [View pull requests](https://github.com/search?q=org%3Amesa+author%3Apavitar-bhargav+is%3Apr&type=pullrequests)
+  → [View GSoC learning space](https://github.com/pavitar-bhargav/GSoC-learning-space)
+
 * **OpenWISP** · *Python · Django · Networking*<br>
   Contributing to OpenWISP backend modules and developer tooling — focused on system reliability, multi-tenant workflows, release automation, and regression test coverage.<br>
   → [View pull requests](https://github.com/search?q=is%3Apr+org%3Aopenwisp+author%3Apavitar-bhargav&type=pullrequests)  
