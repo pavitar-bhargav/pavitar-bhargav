@@ -14,7 +14,7 @@ Contributing backend improvements, bug fixes, and regression tests across produc
 
 * **Mesa** · *Python · Agent-Based Modeling · pytest*<br>
   Contributing to Mesa 4.0 core simulation internals and reactive signaling — focused on event ordering, deterministic state transitions, and regression test coverage.<br>
-  → [View pull requests](https://github.com/search?q=org%3Amesa+author%3Apavitar-bhargav+is%3Apr&type=pullrequests)
+  → [View pull requests](https://github.com/search?q=org%3Amesa+author%3Apavitar-bhargav+is%3Apr&type=pullrequests)<br>
   → [View GSoC learning space](https://github.com/pavitar-bhargav/GSoC-learning-space)
 
 * **OpenWISP** · *Python · Django · Networking*<br>
